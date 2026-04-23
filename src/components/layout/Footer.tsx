@@ -1,44 +1,52 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, Instagram, Sparkles } from 'lucide-react';
+import { Phone, Mail, Instagram, MapPin, Scissors } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#2B2D42] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div>
-            <div className="flex items-center gap-2 mb-3"><Sparkles size={18} className="text-[#E07A5F]" /><h3 className="font-display text-lg">SalonStudio</h3></div>
-            <p className="font-body text-sm text-white/60">Tu belleza, nuestra pasion. Estilistas profesionales a tu servicio.</p>
+    <footer className="bg-[#F7F1E3] border-t border-[#E5E0D6]">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          <div className="lg:col-span-1">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#FF6B6B] flex items-center justify-center"><Scissors size={20} className="text-white" /></div>
+              <span className="font-display text-xl text-[#2C3333]">SalonStudio</span>
+            </div>
+            <p className="font-body text-sm text-[#6B7280] leading-relaxed">Transformamos tu look con estilo y precision. Nuestro equipo de artistas capilares esta listo para realzar tu belleza natural.</p>
           </div>
           <div>
-            <h4 className="font-heading text-base mb-3">Enlaces</h4>
-            <div className="flex flex-col gap-2">
-              <Link to="/" className="font-body text-sm text-white/60 hover:text-[#E07A5F] transition-colors">Inicio</Link>
-              <Link to="/stylists" className="font-body text-sm text-white/60 hover:text-[#E07A5F] transition-colors">Estilistas</Link>
-              <Link to="/gallery" className="font-body text-sm text-white/60 hover:text-[#E07A5F] transition-colors">Galeria</Link>
-              <Link to="/reservar" className="font-body text-sm text-white/60 hover:text-[#E07A5F] transition-colors">Reservar</Link>
+            <h4 className="font-label text-[#2C3333] mb-4">Explorar</h4>
+            <div className="flex flex-col gap-3">
+              <Link to="/" className="font-body text-sm text-[#6B7280] hover:text-[#FF6B6B] transition-colors">Inicio</Link>
+              <Link to="/stylists" className="font-body text-sm text-[#6B7280] hover:text-[#FF6B6B] transition-colors">Estilistas</Link>
+              <Link to="/gallery" className="font-body text-sm text-[#6B7280] hover:text-[#FF6B6B] transition-colors">Galeria</Link>
+              <Link to="/reservar" className="font-body text-sm text-[#6B7280] hover:text-[#FF6B6B] transition-colors">Reservar</Link>
             </div>
           </div>
           <div>
-            <h4 className="font-heading text-base mb-3">Servicios</h4>
-            <div className="flex flex-col gap-2">
-              <span className="font-body text-sm text-white/60">Corte y Estilo</span>
-              <span className="font-body text-sm text-white/60">Coloracion</span>
-              <span className="font-body text-sm text-white/60">Maquillaje</span>
-              <span className="font-body text-sm text-white/60">Tratamientos</span>
+            <h4 className="font-label text-[#2C3333] mb-4">Servicios</h4>
+            <div className="flex flex-col gap-3">
+              <span className="font-body text-sm text-[#6B7280]">Corte y Estilo</span>
+              <span className="font-body text-sm text-[#6B7280]">Coloracion</span>
+              <span className="font-body text-sm text-[#6B7280]">Tratamientos</span>
+              <span className="font-body text-sm text-[#6B7280]">Barberia</span>
             </div>
           </div>
           <div>
-            <h4 className="font-heading text-base mb-3">Contacto</h4>
-            <div className="flex flex-col gap-2">
-              <a href="tel:+15551234567" className="flex items-center gap-2 font-body text-sm text-white/60 hover:text-[#E07A5F]"><Phone size={14} /> (555) 123-4567</a>
-              <a href="mailto:hello@salonstudio.com" className="flex items-center gap-2 font-body text-sm text-white/60 hover:text-[#E07A5F]"><Mail size={14} /> hello@salonstudio.com</a>
-              <a href="#" className="flex items-center gap-2 font-body text-sm text-white/60 hover:text-[#E07A5F]"><Instagram size={14} /> @salonstudio</a>
+            <h4 className="font-label text-[#2C3333] mb-4">Contacto</h4>
+            <div className="flex flex-col gap-3">
+              <a href="tel:+15551234567" className="flex items-center gap-2 font-body text-sm text-[#6B7280] hover:text-[#FF6B6B]"><Phone size={14} /> (555) 123-4567</a>
+              <a href="mailto:hello@salonstudio.com" className="flex items-center gap-2 font-body text-sm text-[#6B7280] hover:text-[#FF6B6B]"><Mail size={14} /> hello@salonstudio.com</a>
+              <a href="#" className="flex items-center gap-2 font-body text-sm text-[#6B7280] hover:text-[#FF6B6B]"><Instagram size={14} /> @salonstudio</a>
+              <span className="flex items-center gap-2 font-body text-sm text-[#6B7280]"><MapPin size={14} /> Miami, FL</span>
             </div>
           </div>
         </div>
-        <div className="border-t border-white/10 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p className="font-label text-white/40">&copy; 2026 SalonStudio. Todos los derechos reservados.</p>
+        <div className="border-t border-[#E5E0D6] mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="font-label text-[#6B7280] text-[10px]">&copy; 2026 SalonStudio. Todos los derechos reservados.</p>
+          <div className="flex gap-6">
+            <span className="font-label text-[#6B7280] text-[10px] hover:text-[#FF6B6B] cursor-pointer">Terminos</span>
+            <span className="font-label text-[#6B7280] text-[10px] hover:text-[#FF6B6B] cursor-pointer">Privacidad</span>
+          </div>
         </div>
       </div>
     </footer>

@@ -2,10 +2,17 @@ import { motion } from 'framer-motion';
 
 export default function SectionHeader({ overline, title, subtitle, align = 'center' }: { overline?: string; title: string; subtitle?: string; align?: 'center' | 'left' }) {
   return (
-    <div className={`mb-10 ${align === 'center' ? 'text-center' : 'text-left'}`}>
-      {overline && <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="font-label uppercase text-[#E07A5F] tracking-[0.15em] mb-3">{overline}</motion.p>}
-      <motion.h2 initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.08 }} className="font-display text-3xl md:text-4xl text-[#2B2D42]">{title}</motion.h2>
-      {subtitle && <motion.p initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.16 }} className="font-body text-[#6C6F82] mt-3 max-w-xl mx-auto">{subtitle}</motion.p>}
+    <div className={`mb-14 ${align === 'center' ? 'text-center' : 'text-left'}`}>
+      {overline && (
+        <motion.p initial={{ opacity: 0, y: 8 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
+          className="font-label text-[#FF6B6B] tracking-[0.2em] mb-4">{overline}</motion.p>
+      )}
+      <motion.h2 initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.06 }}
+        className="font-display text-4xl md:text-5xl lg:text-6xl text-[#2C3333]">{title}</motion.h2>
+      {subtitle && (
+        <motion.p initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.12 }}
+          className="font-body text-[#6B7280] mt-4 max-w-lg mx-auto text-base">{subtitle}</motion.p>
+      )}
     </div>
   );
 }
